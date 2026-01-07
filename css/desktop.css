@@ -1,0 +1,17 @@
+@import url("reset.css");
+
+@media screen and (min-width: 768px) {
+    .card-form {
+        padding: 4rem;
+    }
+
+    .names,
+    .qt-contain {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .name, .rdbtn {
+        flex: 1;
+    }
+}

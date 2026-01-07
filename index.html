@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  
+  <title>Frontend Mentor | Contact form</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/mobile-first.css">
+  <link rel="stylesheet" href="css/desktop.css">
+  <script src="js/app.js" defer></script>
+  
+</head>
+<body>
+    <div class="contenedor">
+      <div class="card-form">
+        <h1 class="title-form">Contact Us</h1>
+        <form class="form">
+            <div class="form__field names">
+              <div class="name">
+                <label class="lbName" for="first_name">First Name <span class="asterisk">*</span></label>
+                <input name="first_name" type="text" id="first_name" class="base_input">
+              </div>
+              <div class="name">
+                <label class="lbLastName" for="last_name">Last Name <span class="asterisk">*</span></label>
+                <input name="last_name" type="text" id="last_name" class="base_input">
+              </div>
+            </div>
+
+            <div class="form__field email">
+              <label for="email">Email <span class="asterisk">*</span></label>
+              <input type="email" id="email" class="email base_input">
+            </div>
+
+            <fieldset class="form__field query_type">
+              <legend>Query Type <span class="asterisk">*</span></legend>
+              <div class="qt-contain">
+                <label for="rdbn" class="rdbtn base_input">
+                <input id="rdbn" type="radio" name="type-query">
+                <p>General Enquiry</p>
+              </label>
+
+              <label for="rdbn2" class="rdbtn base_input">
+                <input id="rdbn2" type="radio" name="type-query">
+                <p>Support Request</p>
+              </label>
+              </div>
+            </fieldset>
+
+            <div class="form__field message">
+              <label for="message">Message <span class="asterisk">*</span></label>
+              <textarea name="message" id="message" class="base_input"></textarea>
+            </div>
+
+            <div class="form__field consent">
+              <label for="consent" class="field-consent">
+                <input type="checkbox" id="consent">
+                <p>I consent to being contacted by the team <span class="asterisk">*</span></p>
+              </label>
+            </div>
+
+            <button class="btn-submit base_input">Submit</button>
+        </form>
+      </div>
+    </div>
+</body>
+</html>
